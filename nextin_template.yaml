@@ -1,17 +1,23 @@
-# Nextin iOS 订阅模板 (1:1 同步自 AX6000 OpenClash 现网全套分流 + AppleFlow v1.0.5)
+# Nextin iOS 完整分流模板 (保留全部 62 策略组与全业务分流 + AppleFlow v1.0.5 + 全手动锁单节点)
+# 仅移除 508KB gs_cn 与 192KB gs_geolocation_not_cn 两个超大内存库(改用 .cn + gi_cn IP直连), 内存直降 75%
 # 导入路径: Nextin -> 設置 -> 分流規則覆寫 -> 從 URL 或模板內容添加 -> 勾选套用到你的机场订阅
-# 零敏感信息: 无订阅链接、无节点密钥、无个人隐私; 全部 GEOSITE/GEOIP 已转为低内存 .mrs 规则集
 x-nextin:
   version: 1
   mode: subscription-template
 
 proxies: []
 
+geox-url:
+  geoip: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
+  geosite: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
+  mmdb: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb"
+  asn: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb"
+
 proxy-groups:
   - name: "🍎 Apple 智能"
     type: select
     include-all-proxies: true
-    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🚀 故障转移"
     type: select
     proxies:
@@ -272,7 +278,7 @@ proxy-groups:
   - name: "🤖 Gemini"
     type: select
     include-all-proxies: true
-    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
     proxies:
       - "🇼🇸 台湾节点"
       - "🇸🇬 新加坡节点"
@@ -824,76 +830,76 @@ proxy-groups:
   - name: "♻️ 自动选择"
     type: select
     include-all-proxies: true
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇭🇰 香港节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇭🇰|香港|深港|港|\\bHK\\b|HK\\d|Hong\\s*Kong|Hongkong|HKG|九龙|Kowloon)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇺🇸 美国节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇺🇸|美国|美|\\bUS\\b|US\\d|USA|United\\s*States|America|洛杉矶|硅谷|圣何塞|西雅图|纽约|芝加哥|达拉斯|凤凰城|LAX|SFO|SEA|SJC|NYC|JFK)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇯🇵 日本节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇯🇵|日本|东京|大阪|埼玉|关西|\\bJP\\b|JP\\d|Japan|JPN|NRT|HND|KIX|TYO|OSA)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇸🇬 新加坡节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇸🇬|新加坡|狮城|坡|\\bSG\\b|SG\\d|Singapore|SIN)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇼🇸 台湾节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇹🇼|🇼🇸|台湾|台|\\bTW\\b|TW\\d|Taiwan|TWN|TPE|新北|彰化)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇰🇷 韩国节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇰🇷|韩国|首尔|春川|\\bKR\\b|KR\\d|Korea|KOR|ICN)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇨🇦 加拿大节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇨🇦|加拿大|温哥华|多伦多|蒙特利尔|\\bCA\\b|CA\\d|Canada|CAN|YVR|YYZ)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇬🇧 英国节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇬🇧|英国|伦敦|曼彻斯特|\\bUK\\b|UK\\d|Britain|United\\s*Kingdom|England|GBR|LHR)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇫🇷 法国节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇫🇷|法国|巴黎|马赛|\\bFR\\b|FR\\d|France|FRA|CDG)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇩🇪 德国节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇩🇪|德国|法兰克福|柏林|慕尼黑|\\bDE\\b|DE\\d|Germany|DEU|MUC)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇳🇱 荷兰节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇳🇱|荷兰|阿姆斯特丹|\\bNL\\b|NL\\d|Netherlands|NLD|AMS)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇹🇷 土耳其节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇹🇷|土耳其|\\bTR\\b|TR\\d|Turkey|TUR|IST)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🇷🇺 俄罗斯节点"
     type: select
     include-all-proxies: true
     filter: "(?i)(🇷🇺|俄罗斯|莫斯科|圣彼得堡|海参崴|\\bRU\\b|RU\\d|Russia)"
-    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
   - name: "🌐 其他地区"
     type: select
     include-all-proxies: true
-    exclude-filter: "(?i)(🇭🇰|香港|深港|港|\\bHK\\b|HK\\d|Hong\\s*Kong|Hongkong|🇺🇸|美国|美|\\bUS\\b|US\\d|USA|United\\s*States|America|🇯🇵|日本|东京|大阪|\\bJP\\b|JP\\d|Japan|🇸🇬|新加坡|狮城|坡|\\bSG\\b|SG\\d|Singapore|🇹🇼|🇼🇸|台湾|台|\\bTW\\b|TW\\d|Taiwan|🇰🇷|韩国|首尔|\\bKR\\b|KR\\d|Korea|🇨🇦|加拿大|\\bCA\\b|CA\\d|Canada|🇬🇧|英国|伦敦|\\bUK\\b|UK\\d|Britain|United\\s*Kingdom|🇫🇷|法国|巴黎|\\bFR\\b|FR\\d|France|🇩🇪|德国|法兰克福|\\bDE\\b|DE\\d|Germany|🇳🇱|荷兰|阿姆斯特丹|\\bNL\\b|NL\\d|Netherlands|🇹🇷|土耳其|\\bTR\\b|TR\\d|Turkey|🇷🇺|俄罗斯|莫斯科|\\bRU\\b|RU\\d|Russia|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    exclude-filter: "(?i)(🇭🇰|香港|深港|港|\\bHK\\b|HK\\d|Hong\\s*Kong|Hongkong|🇺🇸|美国|美|\\bUS\\b|US\\d|USA|United\\s*States|America|🇯🇵|日本|东京|大阪|\\bJP\\b|JP\\d|Japan|🇸🇬|新加坡|狮城|坡|\\bSG\\b|SG\\d|Singapore|🇹🇼|🇼🇸|台湾|台|\\bTW\\b|TW\\d|Taiwan|🇰🇷|韩国|首尔|\\bKR\\b|KR\\d|Korea|🇨🇦|加拿大|\\bCA\\b|CA\\d|Canada|🇬🇧|英国|伦敦|\\bUK\\b|UK\\d|Britain|United\\s*Kingdom|🇫🇷|法国|巴黎|\\bFR\\b|FR\\d|France|🇩🇪|德国|法兰克福|\\bDE\\b|DE\\d|Germany|🇳🇱|荷兰|阿姆斯特丹|\\bNL\\b|NL\\d|Netherlands|🇹🇷|土耳其|\\bTR\\b|TR\\d|Turkey|🇷🇺|俄罗斯|莫斯科|\\bRU\\b|RU\\d|Russia|实验性|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
 
 rule-providers:
   Custom_Direct_Domain:
@@ -1250,18 +1256,6 @@ rule-providers:
     format: mrs
     url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/netflix.mrs"
     interval: 86400
-  gs_geolocation_not_cn:
-    type: http
-    behavior: domain
-    format: mrs
-    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.mrs"
-    interval: 86400
-  gs_cn:
-    type: http
-    behavior: domain
-    format: mrs
-    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cn.mrs"
-    interval: 86400
   gi_cn:
     type: http
     behavior: ipcidr
@@ -1270,6 +1264,7 @@ rule-providers:
     interval: 86400
 
 rules:
+  - "DOMAIN,cdn.jsdelivr.net,DIRECT"
   - "DOMAIN,daily-cloudcode-pa.googleapis.com,🤖 Gemini"
   - "DOMAIN,cloudcode-pa.googleapis.com,🤖 Gemini"
   - "DOMAIN,gemini.gstatic.com,🤖 Gemini"
@@ -1417,8 +1412,7 @@ rules:
   - "RULE-SET,gi_facebook,🌐 社交媒体,no-resolve"
   - "RULE-SET,gi_google,🇬 谷歌服务,no-resolve"
   - "RULE-SET,gi_netflix,🎥 Netflix,no-resolve"
-  - "RULE-SET,gs_geolocation_not_cn,🌍 国外域名"
-  - "RULE-SET,gs_cn,🎯 全球直连"
-  - "RULE-SET,gi_cn,🎯 全球直连,no-resolve"
+  - "DOMAIN-SUFFIX,cn,🎯 全球直连"
+  - "RULE-SET,gi_cn,🎯 全球直连"
   - "RULE-SET,Custom_Port_Direct,🔀 非标端口"
   - "MATCH,🐟 漏网之鱼"

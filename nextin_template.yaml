@@ -1,0 +1,1424 @@
+# Nextin iOS 订阅模板 (1:1 同步自 AX6000 OpenClash 现网全套分流 + AppleFlow v1.0.5)
+# 导入路径: Nextin -> 設置 -> 分流規則覆寫 -> 從 URL 或模板內容添加 -> 勾选套用到你的机场订阅
+# 零敏感信息: 无订阅链接、无节点密钥、无个人隐私; 全部 GEOSITE/GEOIP 已转为低内存 .mrs 规则集
+x-nextin:
+  version: 1
+  mode: subscription-template
+
+proxies: []
+
+proxy-groups:
+  - name: "🍎 Apple 智能"
+    type: select
+    include-all-proxies: true
+    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🚀 故障转移"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📨 Telegram"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎧 Discord"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📞 Talkatone"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📹 Zoom"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "💬 即时通讯"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🌐 社交媒体"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🚀 GitHub"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "📦 容器服务"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "💻 开发者服务"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "📚 学术资源"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "🤖 ChatGPT"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 Copilot"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 Claude"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 Gemini"
+    type: select
+    include-all-proxies: true
+    exclude-filter: "(?i)(香港|HK|Hong\\s*Kong|港|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+    proxies:
+      - "🇼🇸 台湾节点"
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇺🇸 美国节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 Grok"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 国外AI服务"
+    type: select
+    proxies:
+      - "🇼🇸 台湾节点"
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🤖 国内AI服务"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🚀 故障转移"
+      - "♻️ 自动选择"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+  - name: "🎶 TikTok"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📹 YouTube"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 Netflix"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 DisneyPlus"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 HBO"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 PrimeVideo"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 AppleTV+"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎥 Emby"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎻 Spotify"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡节点"
+      - "🇯🇵 日本节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📺 Bahamut"
+    type: select
+    proxies:
+      - "🇼🇸 台湾节点"
+      - "🇭🇰 香港节点"
+      - "🚀 故障转移"
+      - "🎯 全球直连"
+  - name: "🌎 国外媒体"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📰 新闻资讯"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🛒 国外电商"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🪙 加密货币"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "📢 谷歌FCM"
+    type: select
+    proxies:
+      - "🇼🇸 台湾节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "🇬 谷歌服务"
+    type: select
+    proxies:
+      - "🇼🇸 台湾节点"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🍎 苹果服务"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🎯 全球直连"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "Ⓜ️ 微软服务"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🎯 全球直连"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "💾 OneDrive"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "💳 PayPal"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🎯 全球直连"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎮 游戏平台"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🎮 Steam"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🎯 全球直连"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "⏬ PT站点"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+      - "🎯 全球直连"
+  - name: "🚀 测速工具"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🌍 国外域名"
+    type: select
+    proxies:
+      - "🇯🇵 日本节点"
+      - "🎯 全球直连"
+      - "🚀 故障转移"
+      - "♻️ 自动选择"
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+  - name: "🐟 漏网之鱼"
+    type: select
+    proxies:
+      - "🇭🇰 香港节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇼🇸 台湾节点"
+      - "🇰🇷 韩国节点"
+      - "🇨🇦 加拿大节点"
+      - "🇬🇧 英国节点"
+      - "🇫🇷 法国节点"
+      - "🇩🇪 德国节点"
+      - "🇳🇱 荷兰节点"
+      - "🇹🇷 土耳其节点"
+      - "🇷🇺 俄罗斯节点"
+      - "🌐 其他地区"
+      - "♻️ 自动选择"
+  - name: "🔀 非标端口"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🐟 漏网之鱼"
+  - name: "🎯 全球直连"
+    type: select
+    proxies:
+      - "DIRECT"
+  - name: "♻️ 自动选择"
+    type: select
+    include-all-proxies: true
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇭🇰 香港节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇭🇰|香港|深港|港|\\bHK\\b|HK\\d|Hong\\s*Kong|Hongkong|HKG|九龙|Kowloon)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇺🇸 美国节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇺🇸|美国|美|\\bUS\\b|US\\d|USA|United\\s*States|America|洛杉矶|硅谷|圣何塞|西雅图|纽约|芝加哥|达拉斯|凤凰城|LAX|SFO|SEA|SJC|NYC|JFK)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇯🇵 日本节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇯🇵|日本|东京|大阪|埼玉|关西|\\bJP\\b|JP\\d|Japan|JPN|NRT|HND|KIX|TYO|OSA)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇸🇬 新加坡节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇸🇬|新加坡|狮城|坡|\\bSG\\b|SG\\d|Singapore|SIN)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇼🇸 台湾节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇹🇼|🇼🇸|台湾|台|\\bTW\\b|TW\\d|Taiwan|TWN|TPE|新北|彰化)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇰🇷 韩国节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇰🇷|韩国|首尔|春川|\\bKR\\b|KR\\d|Korea|KOR|ICN)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇨🇦 加拿大节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇨🇦|加拿大|温哥华|多伦多|蒙特利尔|\\bCA\\b|CA\\d|Canada|CAN|YVR|YYZ)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇬🇧 英国节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇬🇧|英国|伦敦|曼彻斯特|\\bUK\\b|UK\\d|Britain|United\\s*Kingdom|England|GBR|LHR)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇫🇷 法国节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇫🇷|法国|巴黎|马赛|\\bFR\\b|FR\\d|France|FRA|CDG)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇩🇪 德国节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇩🇪|德国|法兰克福|柏林|慕尼黑|\\bDE\\b|DE\\d|Germany|DEU|MUC)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇳🇱 荷兰节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇳🇱|荷兰|阿姆斯特丹|\\bNL\\b|NL\\d|Netherlands|NLD|AMS)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇹🇷 土耳其节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇹🇷|土耳其|\\bTR\\b|TR\\d|Turkey|TUR|IST)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🇷🇺 俄罗斯节点"
+    type: select
+    include-all-proxies: true
+    filter: "(?i)(🇷🇺|俄罗斯|莫斯科|圣彼得堡|海参崴|\\bRU\\b|RU\\d|Russia)"
+    exclude-filter: "(?i)(剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+  - name: "🌐 其他地区"
+    type: select
+    include-all-proxies: true
+    exclude-filter: "(?i)(🇭🇰|香港|深港|港|\\bHK\\b|HK\\d|Hong\\s*Kong|Hongkong|🇺🇸|美国|美|\\bUS\\b|US\\d|USA|United\\s*States|America|🇯🇵|日本|东京|大阪|\\bJP\\b|JP\\d|Japan|🇸🇬|新加坡|狮城|坡|\\bSG\\b|SG\\d|Singapore|🇹🇼|🇼🇸|台湾|台|\\bTW\\b|TW\\d|Taiwan|🇰🇷|韩国|首尔|\\bKR\\b|KR\\d|Korea|🇨🇦|加拿大|\\bCA\\b|CA\\d|Canada|🇬🇧|英国|伦敦|\\bUK\\b|UK\\d|Britain|United\\s*Kingdom|🇫🇷|法国|巴黎|\\bFR\\b|FR\\d|France|🇩🇪|德国|法兰克福|\\bDE\\b|DE\\d|Germany|🇳🇱|荷兰|阿姆斯特丹|\\bNL\\b|NL\\d|Netherlands|🇹🇷|土耳其|\\bTR\\b|TR\\d|Turkey|🇷🇺|俄罗斯|莫斯科|\\bRU\\b|RU\\d|Russia|剩余流量|距离下次重置|套餐到期|官网|到期|重置|流量)"
+
+rule-providers:
+  Custom_Direct_Domain:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.mrs"
+    interval: 86400
+  Custom_Direct_Classical_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical_IP.yaml"
+    interval: 86400
+  Custom_Proxy_Domain:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Proxy_Domain.mrs"
+    interval: 86400
+  Custom_Proxy_Classical_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Proxy_Classical_IP.yaml"
+    interval: 86400
+  Steam_CDN_Classical:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Steam_CDN_Classical.yaml"
+    interval: 86400
+  Custom_Port_Direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://cdn.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Port_Direct.yaml"
+    interval: 86400
+  gs_private:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/private.mrs"
+    interval: 86400
+  gi_private:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/private.mrs"
+    interval: 86400
+  gs_category_games_at_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-games@cn.mrs"
+    interval: 86400
+  gs_category_game_platforms_download:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-game-platforms-download.mrs"
+    interval: 86400
+  gs_category_public_tracker:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-public-tracker.mrs"
+    interval: 86400
+  gs_zoom:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/zoom.mrs"
+    interval: 86400
+  gs_talkatone:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/talkatone.mrs"
+    interval: 86400
+  gs_telegram:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/telegram.mrs"
+    interval: 86400
+  gs_discord:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/discord.mrs"
+    interval: 86400
+  gs_category_communication:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-communication.mrs"
+    interval: 86400
+  gs_xai:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/xai.mrs"
+    interval: 86400
+  gs_category_social_media_not_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-social-media-!cn.mrs"
+    interval: 86400
+  gs_openai:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.mrs"
+    interval: 86400
+  gs_onedrive:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/onedrive.mrs"
+    interval: 86400
+  gs_bing:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/bing.mrs"
+    interval: 86400
+  gs_anthropic:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/anthropic.mrs"
+    interval: 86400
+  gs_google_gemini:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google-gemini.mrs"
+    interval: 86400
+  gs_category_ai_not_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs"
+    interval: 86400
+  gs_category_ai_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-cn.mrs"
+    interval: 86400
+  gs_docker:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/docker.mrs"
+    interval: 86400
+  gs_category_container:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-container.mrs"
+    interval: 86400
+  gs_github:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/github.mrs"
+    interval: 86400
+  gs_category_dev:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev.mrs"
+    interval: 86400
+  gs_category_scholar_not_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-scholar-!cn.mrs"
+    interval: 86400
+  gs_category_speedtest:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-speedtest.mrs"
+    interval: 86400
+  gs_steam:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/steam.mrs"
+    interval: 86400
+  gs_youtube:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/youtube.mrs"
+    interval: 86400
+  gs_apple_tvplus:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-tvplus.mrs"
+    interval: 86400
+  gs_apple:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple.mrs"
+    interval: 86400
+  gs_microsoft:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/microsoft.mrs"
+    interval: 86400
+  gs_googlefcm:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/googlefcm.mrs"
+    interval: 86400
+  gs_google:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google.mrs"
+    interval: 86400
+  gs_tiktok:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/tiktok.mrs"
+    interval: 86400
+  gs_netflix:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/netflix.mrs"
+    interval: 86400
+  gs_disney:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/disney.mrs"
+    interval: 86400
+  gs_hbo:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/hbo.mrs"
+    interval: 86400
+  gs_primevideo:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/primevideo.mrs"
+    interval: 86400
+  gs_category_emby:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-emby.mrs"
+    interval: 86400
+  gs_spotify:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.mrs"
+    interval: 86400
+  gs_bahamut:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/bahamut.mrs"
+    interval: 86400
+  gs_category_games:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-games.mrs"
+    interval: 86400
+  gs_category_media:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-media.mrs"
+    interval: 86400
+  gs_category_entertainment:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment.mrs"
+    interval: 86400
+  gs_category_pt:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-pt.mrs"
+    interval: 86400
+  gs_paypal:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/paypal.mrs"
+    interval: 86400
+  gs_category_ecommerce:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ecommerce.mrs"
+    interval: 86400
+  gs_category_cryptocurrency:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cryptocurrency.mrs"
+    interval: 86400
+  gs_gfw:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/gfw.mrs"
+    interval: 86400
+  gi_telegram:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/telegram.mrs"
+    interval: 86400
+  gi_twitter:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/twitter.mrs"
+    interval: 86400
+  gi_facebook:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/facebook.mrs"
+    interval: 86400
+  gi_google:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/google.mrs"
+    interval: 86400
+  gi_netflix:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/netflix.mrs"
+    interval: 86400
+  gs_geolocation_not_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.mrs"
+    interval: 86400
+  gs_cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cn.mrs"
+    interval: 86400
+  gi_cn:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/cn.mrs"
+    interval: 86400
+
+rules:
+  - "DOMAIN,daily-cloudcode-pa.googleapis.com,🤖 Gemini"
+  - "DOMAIN,cloudcode-pa.googleapis.com,🤖 Gemini"
+  - "DOMAIN,gemini.gstatic.com,🤖 Gemini"
+  - "DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,siri.apple.com,DIRECT"
+  - "DOMAIN,dejavu.apple.com,DIRECT"
+  - "DOMAIN,sequoia.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,smoot.apple.com,DIRECT"
+  - "DOMAIN,identity.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,push.apple.com,DIRECT"
+  - "DOMAIN-KEYWORD,apple.com.edgekey.net,DIRECT"
+  - "IP-CIDR,17.249.0.0/16,DIRECT,no-resolve"
+  - "IP-CIDR,17.252.0.0/16,DIRECT,no-resolve"
+  - "IP-CIDR,17.57.144.0/22,DIRECT,no-resolve"
+  - "IP-CIDR,17.188.128.0/18,DIRECT,no-resolve"
+  - "IP-CIDR,17.188.20.0/23,DIRECT,no-resolve"
+  - "IP-CIDR6,2403:300:a42::/48,DIRECT,no-resolve"
+  - "IP-CIDR6,2403:300:a51::/48,DIRECT,no-resolve"
+  - "IP-CIDR6,2620:149:a44::/48,DIRECT,no-resolve"
+  - "IP-CIDR6,2a01:b740:a42::/48,DIRECT,no-resolve"
+  - "DOMAIN,gspe1-ssl.ls.apple.com,🍎 Apple 智能"
+  - "DOMAIN,api-siri-prod.apple.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,smp-device-content.apple.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,issuer.apple.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,ropes.apple.com,🍎 Apple 智能"
+  - "DOMAIN,mask-api.icloud.com,🍎 Apple 智能"
+  - "DOMAIN,mask-api.fe2.apple-dns.net,🍎 Apple 智能"
+  - "DOMAIN,mask.icloud.com,🍎 Apple 智能"
+  - "DOMAIN,mask-h2.icloud.com,🍎 Apple 智能"
+  - "DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,app.apple.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,apple-relay.apple.com,🍎 Apple 智能"
+  - "DOMAIN,apple-relay.mask.apple-dns.net,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,apple-relay.cloudflare.com,🍎 Apple 智能"
+  - "DOMAIN,apple-carry-relay.cloudflare.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,apple-relay.fastly-edge.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,apple-relay.akamaized.net,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,cp4.cloudflare.com,🍎 Apple 智能"
+  - "DOMAIN,lens.google.com,🍎 Apple 智能"
+  - "DOMAIN-SUFFIX,openai.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,chatgpt.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,chat.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,sora.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,oaistatic.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,oaiusercontent.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,oaistatsig.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,🤖 ChatGPT"
+  - "DOMAIN,openai-api.arkoselabs.com,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,chatgpt.livekit.cloud,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,host.livekit.cloud,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,turn.livekit.cloud,🤖 ChatGPT"
+  - "DOMAIN-SUFFIX,gemini.google.com,🤖 Gemini"
+  - "DOMAIN,generativelanguage.googleapis.com,🤖 Gemini"
+  - "DOMAIN,proactivebackend-pa.googleapis.com,🤖 Gemini"
+  - "DOMAIN,robinfrontend-pa.googleapis.com,🤖 Gemini"
+  - "DOMAIN,aistudio.google.com,🤖 Gemini"
+  - "DOMAIN,alkalimakersuite-pa.clients6.google.com,🤖 Gemini"
+  - "DOMAIN-SUFFIX,deepmind.google,🤖 Gemini"
+  - "DOMAIN-SUFFIX,anthropic.com,🤖 Claude"
+  - "DOMAIN-SUFFIX,claude.ai,🤖 Claude"
+  - "DOMAIN-SUFFIX,claude.com,🤖 Claude"
+  - "DOMAIN-SUFFIX,claudeusercontent.com,🤖 Claude"
+  - "DOMAIN-SUFFIX,x.ai,🤖 Grok"
+  - "DOMAIN-SUFFIX,grok.com,🤖 Grok"
+  - "DOMAIN-SUFFIX,gdmf.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,mesu.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,xp.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,swscan.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,swquery.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,swdownload.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,swcdn.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,swdist.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,updates.cdn-apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,updates-http.cdn-apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,appldnld.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,oscdn.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,apps.mzstatic.com,DIRECT"
+  - "DOMAIN-SUFFIX,weatherkit.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,location.apple.com,DIRECT"
+  - "DST-PORT,123,DIRECT"
+  - "DOMAIN-SUFFIX,gs.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,gg.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,ig.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,gdmf-ados.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,ocsp.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,ocsp2.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,valid.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,crl.apple.com,DIRECT"
+  - "DOMAIN-SUFFIX,certs.apple.com,DIRECT"
+  - "RULE-SET,gs_private,🎯 全球直连"
+  - "RULE-SET,gi_private,🎯 全球直连,no-resolve"
+  - "RULE-SET,Custom_Direct_Domain,🎯 全球直连"
+  - "RULE-SET,Custom_Direct_Classical_IP,🎯 全球直连"
+  - "RULE-SET,Custom_Proxy_Domain,🚀 故障转移"
+  - "RULE-SET,Custom_Proxy_Classical_IP,🚀 故障转移"
+  - "RULE-SET,gs_category_games_at_cn,🎯 全球直连"
+  - "RULE-SET,Steam_CDN_Classical,🎯 全球直连"
+  - "RULE-SET,gs_category_game_platforms_download,🎯 全球直连"
+  - "RULE-SET,gs_category_public_tracker,🎯 全球直连"
+  - "RULE-SET,gs_zoom,📹 Zoom"
+  - "RULE-SET,gs_talkatone,📞 Talkatone"
+  - "RULE-SET,gs_telegram,📨 Telegram"
+  - "RULE-SET,gs_discord,🎧 Discord"
+  - "RULE-SET,gs_category_communication,💬 即时通讯"
+  - "RULE-SET,gs_xai,🤖 Grok"
+  - "RULE-SET,gs_category_social_media_not_cn,🌐 社交媒体"
+  - "RULE-SET,gs_openai,🤖 ChatGPT"
+  - "RULE-SET,gs_onedrive,💾 OneDrive"
+  - "RULE-SET,gs_bing,🤖 Copilot"
+  - "RULE-SET,gs_anthropic,🤖 Claude"
+  - "RULE-SET,gs_google_gemini,🤖 Gemini"
+  - "RULE-SET,gs_category_ai_not_cn,🤖 国外AI服务"
+  - "RULE-SET,gs_category_ai_cn,🤖 国内AI服务"
+  - "RULE-SET,gs_docker,📦 容器服务"
+  - "RULE-SET,gs_category_container,📦 容器服务"
+  - "RULE-SET,gs_github,🚀 GitHub"
+  - "RULE-SET,gs_category_dev,💻 开发者服务"
+  - "RULE-SET,gs_category_scholar_not_cn,📚 学术资源"
+  - "RULE-SET,gs_category_speedtest,🚀 测速工具"
+  - "RULE-SET,gs_steam,🎮 Steam"
+  - "RULE-SET,gs_youtube,📹 YouTube"
+  - "RULE-SET,gs_apple_tvplus,🎥 AppleTV+"
+  - "RULE-SET,gs_apple,🍎 苹果服务"
+  - "RULE-SET,gs_microsoft,Ⓜ️ 微软服务"
+  - "RULE-SET,gs_googlefcm,📢 谷歌FCM"
+  - "RULE-SET,gs_google,🇬 谷歌服务"
+  - "RULE-SET,gs_tiktok,🎶 TikTok"
+  - "RULE-SET,gs_netflix,🎥 Netflix"
+  - "RULE-SET,gs_disney,🎥 DisneyPlus"
+  - "RULE-SET,gs_hbo,🎥 HBO"
+  - "RULE-SET,gs_primevideo,🎥 PrimeVideo"
+  - "RULE-SET,gs_category_emby,🎥 Emby"
+  - "RULE-SET,gs_spotify,🎻 Spotify"
+  - "RULE-SET,gs_bahamut,📺 Bahamut"
+  - "RULE-SET,gs_category_games,🎮 游戏平台"
+  - "RULE-SET,gs_category_media,📰 新闻资讯"
+  - "RULE-SET,gs_category_entertainment,🌎 国外媒体"
+  - "RULE-SET,gs_category_pt,⏬ PT站点"
+  - "RULE-SET,gs_paypal,💳 PayPal"
+  - "RULE-SET,gs_category_ecommerce,🛒 国外电商"
+  - "RULE-SET,gs_category_cryptocurrency,🪙 加密货币"
+  - "RULE-SET,gs_gfw,🚀 故障转移"
+  - "RULE-SET,gi_telegram,📨 Telegram,no-resolve"
+  - "RULE-SET,gi_twitter,🌐 社交媒体,no-resolve"
+  - "RULE-SET,gi_facebook,🌐 社交媒体,no-resolve"
+  - "RULE-SET,gi_google,🇬 谷歌服务,no-resolve"
+  - "RULE-SET,gi_netflix,🎥 Netflix,no-resolve"
+  - "RULE-SET,gs_geolocation_not_cn,🌍 国外域名"
+  - "RULE-SET,gs_cn,🎯 全球直连"
+  - "RULE-SET,gi_cn,🎯 全球直连,no-resolve"
+  - "RULE-SET,Custom_Port_Direct,🔀 非标端口"
+  - "MATCH,🐟 漏网之鱼"
